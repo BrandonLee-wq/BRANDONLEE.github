@@ -1,0 +1,5 @@
+http://localhost/CHAMBITAS/index.php
+
+admin@chambitas.com
+
+Contraseña: 1234
